@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>handWar</title>
+    <link rel="stylesheet" href="handWar.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" 
+    crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<body>
+    <div>
+        <button id="replay"><i class="fa-solid fa-repeat"></i></button>
+        <select name="Mode" class="mode" id="modeSelect">
+            <option value="dark">Dark Color</option>
+            <option value="light">Light Color</option>
+        </select>
+        <button id="exit"><h2 class="fa-solid fa-door-open"></h2></button>
+        <div class="title"><h1>Hand War</h1></div> 
+        <div class="display-result"></div>
+    </div>
+    <div class="box">
+        <div class="score" id="userpoints"><p>0</p></div>
+        <div class="motion" id="userhand"></div>
+        <span class="result">VS</span>
+        <div class="motion" id="bothand"></div>
+        <div class="score" id="botpoints"><p>0</p></div>
+    </div>
+    <div class="name">
+        <div id="user"><p class="font-color">You</p></div>
+        <div id="bot"><p class="font-color">Bot</p></div>
+    </div>
+    <div class="choice">
+        <div><div class="minbox" id="rock"></div><p class="font-color">Rock</p></div>
+        <div><div class="minbox" id="paper"></div><p class="font-color">Paper</p></div>
+        <div><div class="minbox" id="scissors"></div><p class="font-color">Scissors</p></div>
+    </div>
+    <script src="handWar.js"></script>
+</body>
+</html>
